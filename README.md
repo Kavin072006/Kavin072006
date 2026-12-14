@@ -1,180 +1,196 @@
 
-<!-- =============== HERO SECTION =============== -->
+<!-- ======================================= -->
+<!--          KAVIN.EXE PROFILE              -->
+<!-- ======================================= -->
 
 <div align="center">
 
-# 👋 Hello, World! I'm Kavin Kumar A
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090979,50:301B70,100:00D4FF&text=KAVIN.EXE&fontColor=FFFFFF&fontSize=65&animation=fadeIn&fontAlignY=50&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descAlignY=70&descSize=15" width="100%"/>
 
-### `Computer Science Engineer | AI & ML Explorer | Developer`
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Reality;Exploring+Artificial+Intelligence;Building+With+Python+%26+SQL;Learning+Today%2C+Innovating+Tomorrow" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Initializing+Developer+Profile...;Computer+Science+%7C+AI+%26+ML;Python+%7C+SQL+%7C+MySQL;Curiosity+is+my+Operating+System;Ideas+%E2%86%92+Code+%E2%86%92+Innovation" />
+
+<br/>
+
+**[ GITHUB ]** &nbsp; **[ AI / ML ]** &nbsp; **[ SOFTWARE DEVELOPMENT ]**
 
 <br/>
 
 <a href="https://github.com/Kavin072006">
-<img src="https://img.shields.io/badge/GitHub-Kavin072006-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/PROFILE-Kavin072006-111827?style=for-the-badge&logo=github&logoColor=00D4FF"/>
 </a>
+
 <a href="https://www.linkedin.com/in/kavin-kumar-a-58616534b/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:ak03kaveen@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/CONNECT-LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=00D4FF"/>
 </a>
 
 </div>
 
 ---
 
-<!-- =============== ABOUT ME =============== -->
+## ◈ 01 / SYSTEM IDENTITY
 
-## 🧑‍💻 Who Am I?
+```text
+USER       : KAVIN KUMAR A
+ROLE       : CSE STUDENT | AI & ML
+LOCATION   : CHENNAI, INDIA
+EDUCATION  : JERUSALEM COLLEGE OF ENGINEERING
+FOCUS      : SOFTWARE DEVELOPMENT
+             ARTIFICIAL INTELLIGENCE
+             MACHINE LEARNING
 
-I'm **Kavin Kumar A**, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Jerusalem College of Engineering, Chennai.
+STATUS     : LEARNING / BUILDING / EVOLVING
+```
 
-I enjoy exploring technology, solving problems, developing applications, and turning creative ideas into practical solutions.
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-- 🎓 CSE – Artificial Intelligence & Machine Learning
-- 💡 Interested in AI, ML and Software Development
-- 🐍 Working with Python and SQL
-- 🗄️ Exploring Database Management with MySQL
-- 🏆 Executive Member – Institution of Engineers (India)
-- 🤝 Passionate about teamwork, leadership and innovation
-- 📍 Chennai, Tamil Nadu, India
+I enjoy transforming ideas into practical applications, exploring emerging technologies, and continuously improving my development skills.
 
-> "Don't just learn technology. Explore it, experiment with it, and create something meaningful."
+> "Think beyond limitations. Build beyond imagination."
 
 ---
 
-<!-- =============== TECH STACK =============== -->
-
-## ⚡ My Tech Universe
+## ◈ 02 / TECHNOLOGY ARSENAL
 
 <div align="center">
 
-### Programming Languages
+### PROGRAMMING
 
 <img src="https://skillicons.dev/icons?i=python,mysql" />
 
-### Tools & Technologies
+### DEVELOPMENT TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
-**Areas of Interest**
-
-- Artificial Intelligence
-- Machine Learning
-- Software Development
-- Database Management
-- Application Development
+| DOMAIN | TECHNOLOGIES |
+|:---|:---|
+| Programming | Python, SQL |
+| Database | MySQL |
+| Tools | Git, GitHub, VS Code |
+| Interests | AI, ML, Software Development |
 
 ---
 
-<!-- =============== PROJECTS =============== -->
+## ◈ 03 / PROJECT LAB
 
-## 🚀 Projects & Creations
+### [01] RAILWAY RESERVATION SYSTEM
 
-### 🚆 Railway Reservation System
+```text
+PROJECT_TYPE : DATABASE APPLICATION
+LANGUAGE     : PYTHON
+INTERFACE    : TKINTER
+DATABASE     : MYSQL
+```
 
-**Tech Stack:** Python | Tkinter | MySQL
+**Project Overview**
 
-- Developed a GUI-based railway reservation system.
-- Implemented CRUD operations and record management.
-- Integrated search and reporting functionalities.
+- GUI-based railway reservation application.
+- CRUD operations and record management.
+- Search and reporting functionality.
+- Database integration using MySQL.
 
-### 🎮 Endless Runner Game
+### [02] ENDLESS RUNNER GAME
 
-**Tech Stack:** Python
+```text
+PROJECT_TYPE : 2D GAME DEVELOPMENT
+LANGUAGE     : PYTHON
+TRAINING     : TECHFORCE ACADEMY
+```
+
+**Project Overview**
 
 - Developed a 2D endless runner game.
-- Implemented player controls, scoring and obstacle logic.
-- Explored game loops and interactive design.
+- Implemented player controls and scoring.
+- Designed obstacle logic and game mechanics.
+- Explored interactive game development.
 
 ---
 
-<!-- =============== EXPERIENCE =============== -->
+## ◈ 04 / PROFESSIONAL JOURNEY
 
-## 💼 Professional Journey
-
-### 🤖 Artificial Intelligence Intern
+### ARTIFICIAL INTELLIGENCE INTERN
 **RETECH Solutions Pvt. Ltd.**
 
-📅 June 16 – June 21, 2025 | Online
+`JUNE 2025 | ONLINE`
 
 - Completed internship training in Artificial Intelligence.
 
-### 🎤 Workshop Coordinator
+### WORKSHOP COORDINATOR
 **Generative AI: Tools & Techniques for Innovation**
 
-📅 March 2025
+`MARCH 2025`
 
 - Coordinated a two-day technical workshop.
 - Guided students in AI chatbot development.
-- Worked with Python, Machine Learning and NLP concepts.
+- Worked with Python, ML and NLP concepts.
 
-### 🏅 Executive Member – IEI
-
-**The Institution of Engineers (India)**
+### EXECUTIVE MEMBER
+**The Institution of Engineers (India) – IEI**
 
 - Participated in an Inter-Department Paper Presentation.
-- Developed leadership, teamwork and coordination skills.
+- Developed leadership and teamwork experience.
 
 ---
 
-<!-- =============== CERTIFICATIONS =============== -->
+## ◈ 05 / CERTIFICATION VAULT
 
-## 📜 Certifications & Learning
+```text
+[01] IBM SKILLSBUILD
+     Artificial Intelligence Fundamentals
 
-- IBM SkillsBuild – Artificial Intelligence Fundamentals
-- IBM SkillsBuild – Customer Engagement
-- Cisco Networking Academy – Networking Basics
-- TechForce Academy – Game Development Training
+[02] IBM SKILLSBUILD
+     Customer Engagement
+
+[03] CISCO NETWORKING ACADEMY
+     Networking Basics
+
+[04] TECHFORCE ACADEMY
+     Game Development Training
+```
 
 ---
 
-<!-- =============== GITHUB ANALYTICS =============== -->
-
-## 📊 GitHub Analytics
+## ◈ 06 / GITHUB COMMAND CENTER
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kavin072006&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=Kavin072006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8A2BE2" width="49%"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavin072006&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavin072006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF" width="49%"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Kavin072006&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Kavin072006&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=8A2BE2" width="75%"/>
 
 </div>
 
 ---
 
-<!-- =============== CONNECT =============== -->
-
-## 🌐 Let's Connect & Collaborate
-
-I'm interested in connecting with developers, technology enthusiasts and people who love innovation.
+## ◈ 07 / ESTABLISH CONNECTION
 
 <div align="center">
 
-<a href="https://github.com/Kavin072006">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+**Have an idea? Let's build something meaningful.**
+
+<a href="mailto:ak03kaveen@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-00D4FF?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
 
 <a href="https://www.linkedin.com/in/kavin-kumar-a-58616534b/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:ak03kaveen@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Say_Hello-red?style=for-the-badge&logo=gmail"/>
+<a href="https://github.com/Kavin072006">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-### ✨ Explore. Experiment. Engineer. Evolve.
+### `SYSTEM MESSAGE: NEVER STOP LEARNING.`
 
-**Thanks for visiting my profile! 🚀**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00D4FF&height=110&section=footer"/>
 
 </div>
